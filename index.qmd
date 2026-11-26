@@ -35,7 +35,7 @@ I study race and racism in international politics, global inequality, migration 
 
 My first book ([order here!](https://press.princeton.edu/books/hardcover/9780691238739/undesirable-immigrants)), *Undesirable Immigrants: Why Racism Persists in International Migration*, was published by Princeton University Press in its International History and Politics series in August 2022. The book received a 2023 Best Book Award from the Race, Ethnicity, and Politics section of the American Political Science Association. It was recently profiled in [*Mother Jones*](https://www.motherjones.com/politics/2022/08/the-chinese-exclusion-act-may-be-in-the-past-but-racism-still-drives-most-immigration-policies/). I also talked about it on the [*New Books in Political Science* podcast](https://newbooksnetwork.com/undesirable-immigrants).
 
-I am completing a second book, [*Hierarchies of Worth: Race and the Distribution of Concern in World Politics*](books/hierarchies.qmd), which argues that international order distributes not only power and rights, but also the political costs states are willing to bear for different populations.
+My second book, [*Hierarchies of Worth: Race and the Distribution of Concern in World Politics*](books/hierarchies.qmd), is under contract with Cambridge University Press. It argues that international order distributes not only power and rights, but also the political costs states are willing to bear for different populations.
 
 I received a Ph.D. from the Ohio State University, an M.Sc. from the London School of Economics in International Relations (Research), and a B.A. from the Johns Hopkins University in International Studies and Political Science. I am a proud native of Des Moines, Iowa: [one of the coolest cities in the world](https://www.politico.com/magazine/story/2016/01/how-des-moines-iowa-got-cool-213552).
 
@@ -43,6 +43,7 @@ Prospective Ph.D. and M.A. applicants: please see the [Prospective students](con
 
 ## Recent
 
+- **November 2026.** [*Hierarchies of Worth*](books/hierarchies.qmd) is under contract with Cambridge University Press.
 - **June 2026.** *Scarcity, Strategy, and the Racialized Politics of Refugee Admission* [forthcoming](https://doi.org/10.1086/742812) at *The Journal of Politics*. [[preprint](https://osf.io/preprints/socarxiv/fm8u4_v1)]
 - **June 2026.** *Reliable Panel Regression: A Default Workflow for Slow-Moving, Mismeasured Variables* — new [working paper](https://arxiv.org/abs/2606.14009), with companion R package [`ferobust`](https://github.com/asrosenberg/ferobust).
 - **April 2026.** *The Discretionary Color Line in International Institutions* — new [working paper](https://osf.io/preprints/socarxiv/962sx_v1).

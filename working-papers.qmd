@@ -6,7 +6,7 @@ Drafts available on request.
 
 ::: {.pub-entry}
 [The Discretionary Color Line in International Institutions]{.pub-title}\
-[Revise and resubmit, *American Political Science Review*.]{.pub-venue}
+[Revised and resubmitted, *American Political Science Review*.]{.pub-venue}
 
 ```{=html}
 <div class="pub-links"><details class="abs-toggle"><summary>Abstract</summary></details><a href="https://osf.io/preprints/socarxiv/962sx_v1">PDF</a><div class="abs-panel">A growing literature documents racial hierarchy in international institutions. I test whether formally equal rules eliminate that hierarchy in practice. I argue that this hierarchy emerges when international institutions centralize formally color-blind rules while distributing discretionary implementation authority across states, allowing national racial classifications to shape how those rules are applied. I test this argument in the Schengen visa regime, where states apply substantially harmonized rules but national consulates retain discretion. Bilateral ancestral distance, a measure of perceived racial difference, predicts visa refusals after accounting for major bilateral confounders and all time-varying characteristics of applicant nationalities and issuing states. The relationship is driven by contemporary, not pre-1500, ancestral distance, intensifies under consular workload, and is stronger where national populations hold more restrictive attitudes toward racially different immigrants. The institutional allocation of implementation authority in IOs can therefore convert national racial classifications into international institutional racism.</div></div>
