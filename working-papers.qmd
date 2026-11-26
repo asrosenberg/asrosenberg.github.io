@@ -5,7 +5,7 @@ title: "Working Papers"
 Drafts available on request.
 
 ::: {.pub-entry}
-[The Discretionary Color Line in International Institutions]{.pub-title}\
+[The Discretionary Color Line under International Institutions]{.pub-title}\
 [Revised and resubmitted, *American Political Science Review*.]{.pub-venue}
 
 ```{=html}
