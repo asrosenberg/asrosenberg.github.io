@@ -3,6 +3,8 @@ title: "Peer-Reviewed Articles"
 ---
 
 ::: {.pub-entry}
+![](assets/journals/apsr.jpg){.pub-cover-img fig-alt="American Political Science Review cover"}
+
 ::: {.pub-body}
 [The Discretionary Color Line under International Institutions]{.pub-title}\
 [Conditionally accepted, *American Political Science Review*.]{.pub-venue}
